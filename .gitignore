@@ -1,0 +1,16 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env*
+.DS_Store
+._*
+weights/
+data/
+runs/
+predictions/
+vendor/dinov2/
+*.pth
+*.pt
+*.npy
+*.npz
+*.log
